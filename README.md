@@ -22,7 +22,7 @@ des articles, un pharmacien valide chaque médicament, et les bénéficiaires en
 ## Lancer l'application
 
 ```powershell
-docker compose --profile app up -d --build
+docker compose up --build
 ```
 
 Ouvrir http://localhost:8080. Arrêt (les données sont conservées) :

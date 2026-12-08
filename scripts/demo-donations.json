@@ -1,0 +1,132 @@
+{
+  "medications": [
+    {
+      "key": "doliprane",
+      "name": "Doliprane",
+      "dci": "Paracétamol",
+      "dosage": "1000 mg",
+      "form": "COMPRIME",
+      "quantity": 2,
+      "lot_number": "DL24-118",
+      "expiry_date": "2027-11-30",
+      "description": "Deux boîtes de 8 comprimés, jamais ouvertes. Achetées pendant une grippe et finalement non utilisées. Conservées dans un placard, à l'abri de la chaleur et de l'humidité."
+    },
+    {
+      "key": "efferalgan",
+      "name": "Efferalgan",
+      "dci": "Paracétamol",
+      "dosage": "500 mg",
+      "form": "COMPRIME",
+      "quantity": 1,
+      "lot_number": "EF-5521",
+      "expiry_date": "2028-03-31",
+      "description": "Boîte de comprimés effervescents scellée. Achetée en double par erreur en pharmacie."
+    },
+    {
+      "key": "augmentin",
+      "name": "Augmentin",
+      "dci": "Amoxicilline / acide clavulanique",
+      "dosage": "1 g / 125 mg",
+      "form": "SACHET",
+      "quantity": 1,
+      "lot_number": "AUG-7741",
+      "expiry_date": "2027-09-30",
+      "description": "Boîte de sachets non entamée, restée après un changement de traitement prescrit par le médecin. Antibiotique : à remettre uniquement sur ordonnance."
+    },
+    {
+      "key": "ventoline",
+      "name": "Ventoline",
+      "dci": "Salbutamol",
+      "dosage": "100 µg/dose",
+      "form": "SPRAY",
+      "quantity": 1,
+      "lot_number": "VT-30219",
+      "expiry_date": "2028-01-31",
+      "description": "Inhalateur neuf, dans son emballage d'origine scellé. Peut aider une personne asthmatique en attente de son renouvellement."
+    },
+    {
+      "key": "smecta",
+      "name": "Smecta",
+      "dci": "Diosmectite",
+      "dosage": "3 g",
+      "form": "SACHET",
+      "quantity": 2,
+      "lot_number": "SM-0832",
+      "expiry_date": "2028-06-30",
+      "description": "Deux boîtes de sachets en poudre, intactes. Données après le retour d'un voyage où elles n'ont pas servi."
+    },
+    {
+      "key": "spasfon",
+      "name": "Spasfon",
+      "dci": "Phloroglucinol",
+      "dosage": "80 mg",
+      "form": "COMPRIME",
+      "quantity": 1,
+      "lot_number": "SP-4410",
+      "expiry_date": "2027-12-31",
+      "description": "Boîte de comprimés orodispersibles jamais ouverte."
+    },
+    {
+      "key": "gaviscon",
+      "name": "Gaviscon",
+      "dci": "Alginate de sodium / bicarbonate de sodium",
+      "dosage": "500 mg / 267 mg",
+      "form": "SUSPENSION",
+      "quantity": 1,
+      "lot_number": "GV-2207",
+      "expiry_date": "2027-10-31",
+      "description": "Flacon de suspension buvable scellé, jamais ouvert. Conservé à température ambiante."
+    }
+  ],
+  "equipment": [
+    {
+      "key": "fauteuil",
+      "title": "Fauteuil roulant pliable",
+      "category": "FAUTEUIL_ROULANT",
+      "condition": "TRES_BON",
+      "description": "Fauteuil roulant pliable, largeur d'assise 45 cm, freins et repose-pieds en bon état. Utilisé quelques mois par mon père après une opération. Se plie facilement pour le transport en voiture."
+    },
+    {
+      "key": "bequilles",
+      "title": "Paire de béquilles réglables",
+      "category": "BEQUILLES",
+      "condition": "BON",
+      "description": "Paire de béquilles en aluminium réglables en hauteur, embouts antidérapants en bon état. Utilisées six semaines après une entorse."
+    },
+    {
+      "key": "deambulateur",
+      "title": "Déambulateur à roulettes avec siège",
+      "category": "DEAMBULATEUR",
+      "condition": "TRES_BON",
+      "description": "Rollator 4 roues avec freins, siège et panier. Pliable. Idéal pour une personne âgée qui a besoin d'appui pour marcher."
+    },
+    {
+      "key": "lit",
+      "title": "Lit médicalisé électrique",
+      "category": "LIT_MEDICAL",
+      "condition": "BON",
+      "description": "Lit médicalisé avec relève-buste et hauteur réglables électriquement, barrières latérales. Fonctionne parfaitement. À récupérer sur place (démontable)."
+    },
+    {
+      "key": "tensiometre",
+      "title": "Tensiomètre électronique au bras",
+      "category": "TENSIOMETRE",
+      "condition": "NEUF",
+      "description": "Tensiomètre automatique au bras, reçu en cadeau et jamais utilisé. Livré avec son brassard et sa pochette."
+    },
+    {
+      "key": "aerosol",
+      "title": "Appareil d'aérosolthérapie (nébuliseur)",
+      "category": "AEROSOL",
+      "condition": "TRES_BON",
+      "description": "Nébuliseur à compresseur avec masque adulte et masque enfant neufs. Utile pour les traitements respiratoires à domicile."
+    },
+    {
+      "key": "canne",
+      "title": "Canne de marche réglable",
+      "category": "CANNE",
+      "condition": "BON",
+      "description": "Canne en aluminium réglable en hauteur avec poignée ergonomique et embout antidérapant."
+    }
+  ]
+}
